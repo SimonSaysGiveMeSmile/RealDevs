@@ -1,5 +1,9 @@
 # RealDevs - Team Momentum Analytics
 
+RealDevs is a local-first GitHub analytics dashboard that tracks commits, pull requests and issues across your repositories for startup founders and engineering team leads who want a daily view of developer productivity, team momentum and risk flags.
+
+Built with Next.js, React, TypeScript and Tailwind CSS on the front end and Python Flask, SQLAlchemy and SQLite on the back end; runs with Docker Compose or on Vercel. MIT licensed.
+
 ## Introduction
 
 **RealDevs** is a powerful analytics tool designed for project team leads and startup founders who need a quick, daily overview of their team's performance. Whether you're managing a growing engineering team or tracking progress across multiple projects, RealDevs provides the insights you need to spot potential risks, monitor project progress, and compare team member contributions—all at a glance.
@@ -191,15 +195,15 @@ NEXT_PUBLIC_API_URL=http://localhost:8000/api
 ### Vercel Deployment (Recommended)
 
 Deploy to Vercel in minutes! See:
-- **[Quick Start Guide](./VERCEL_QUICKSTART.md)** - Fast deployment steps
+- **[Quick Start Guide](./docs/VERCEL_QUICK_START.md)** - Fast deployment steps
 - **[Deployment Options](./docs/VERCEL_DEPLOYMENT_OPTIONS.md)** - Choose the right approach
-- **[Complete Guide](./VERCEL_DEPLOYMENT_GUIDE.md)** - Detailed documentation
+- **[Complete Guide](./docs/VERCEL_COMPLETE_GUIDE.md)** - Detailed documentation
 
 Your project is pre-configured for Vercel deployment with Flask backend + Next.js frontend on the same domain.
 
 ### Self-Hosting
 
-See [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) for self-hosting options.
+Run it on your own machine or server with Docker Compose (`make docker-up`, see [Quick Start](#quick-start)). Architecture and API details: [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md), [docs/API.md](./docs/API.md).
 
 **Warning**: Phase 1 is designed for local-first use. Hosting PAT flow requires additional security measures.
 

@@ -1,0 +1,27 @@
+# RealDevs
+
+> RealDevs (Team Momentum Analytics) is a local-first GitHub analytics dashboard for startup founders and engineering team leads. It reads commits, pull requests and issues through a read-only GitHub personal access token and shows team momentum, contributor rankings, internal vs external contributions, risk flags (inactivity, single points of failure, stale repositories) and weekly recaps. The token is stored encrypted locally and data stays in a local SQLite database.
+
+- What it is: developer productivity and engineering metrics dashboard built on the GitHub API
+- Stack: Next.js (App Router), React 19, TypeScript, TanStack Query, shadcn/ui, Tailwind CSS, Recharts; Python Flask, SQLAlchemy 2, Alembic, SQLite, httpx, Fernet encryption
+- Run: Docker Compose (make docker-up) or Flask + Next.js dev servers; deployable to Vercel
+- Website: https://www.realdevs.pro
+- License: MIT
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/README.md): features, quick start, GitHub PAT setup, configuration, architecture
+- [Architecture](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/ARCHITECTURE.md)
+- [API reference](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/API.md)
+- [Backend routes](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/apps/api/app/api/routes.py)
+- [Dashboard page](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/apps/web/src/app/page.tsx)
+
+## Optional
+
+- [Contributing](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/CONTRIBUTING.md)
+- [Vercel quick start](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/VERCEL_QUICK_START.md)
+- [Vercel deployment options](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/VERCEL_DEPLOYMENT_OPTIONS.md)
+- [Vercel troubleshooting](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docs/VERCEL_TROUBLESHOOTING.md)
+- [Makefile](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/Makefile)
+- [docker-compose.yml](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/docker-compose.yml)
+- [License](https://github.com/SimonSaysGiveMeSmile/RealDevs/blob/main/LICENSE)
